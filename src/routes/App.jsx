@@ -3,13 +3,13 @@ import { useEffect, useState } from "react";
 
 import Login from "./Login";
 import Signup from "./Signup";
-import Dashboard from "./Dashboard/Dashboard";
-import Navbar from "./Navbar";
+import Dashboard from "./dashboard/Dashboard";
+import Navbar from "../components/Navbar";
 import Products from "./Products";
 import Pricing from "./Pricing";
 import Settings from "./Settings";
-import PricingAnalytics from "./Dashboard/PricingAnalytics";
-import RevenueAnalytics from "./Dashboard/RevenueAnalytics";
+import PricingAnalytics from "./dashboard/PricingAnalytics";
+import RevenueAnalytics from "./dashboard/RevenueAnalytics";
 
 
 
